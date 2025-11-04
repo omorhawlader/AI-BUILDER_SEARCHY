@@ -55,6 +55,8 @@ export const useEditor = (projectId: string="omar") => {
         // if (commits?.length > 0) {
         //     setCommits(commits);
         // }
+
+        
         client.setQueryData(["editor.project"], project);
         localStorage.setItem("editorProject", project)
     };
